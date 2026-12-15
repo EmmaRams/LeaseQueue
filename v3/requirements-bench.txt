@@ -1,0 +1,5 @@
+pgserver==0.1.4
+psycopg[binary]==3.3.10
+redis==8.2.1
+redislite==6.2.912183
+matplotlib==3.10.8
