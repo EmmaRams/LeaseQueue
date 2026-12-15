@@ -1,0 +1,1 @@
+{"pause_cycles": 10000, "b_first": 2500, "a_paid_before_pause": 5000, "a_paid_after_reassignment": 2500, "orders": 10000, "total_cents": 100000000, "stale_rejections": 10000, "charges": 10000, "duplicate_charges": 0, "completed": 10000}

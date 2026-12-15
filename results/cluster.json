@@ -1,0 +1,1 @@
+{"voters": 3, "minority_write_acknowledged": false, "minority_write_visible_after_restart": false, "leader_kills": 1, "follower_cuts": 3, "all_restarted": true, "final_log_index": 577, "identical_committed_digests": true, "completed": 21, "duplicate_charges": 0}
