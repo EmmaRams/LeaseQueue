@@ -43,3 +43,5 @@ python simulate.py --seed 8812 --mutant
 The final command deliberately violates the outbox invariant and must fail. The original benchmark CSVs are included in v3; regenerate them with the benchmark scripts on Linux. Results depend on hardware and workload.
 
 All payments are simulated. The Go/Raft service and Python recovery lab use different on-disk formats and payment protocols.
+
+See [the experimental results, reproduction commands and limitations](docs/EXPERIMENTS.md). Use a private lab only; the HTTP API is unauthenticated.

@@ -1,0 +1,7 @@
+One $100 order. Two valid leases. Who gets to charge it?
+1. A gets token 1, pauses, then B gets token 2.
+2. A resumes and reaches the payment service before B.
+   A   payment=charged    acknowledgment=stale
+   B   payment=replayed   acknowledgment=ok
+3. Fencing only: $200.00. Stable ID + atomic debit: $100.00.
+4. A second order lost its acknowledgment. The worker recovered it without charging again.
