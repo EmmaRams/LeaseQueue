@@ -1,0 +1,13 @@
+name: LeaseQueue
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: cd v3 && python -m unittest -v && python simulate.py --count 30

@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.log
+v1/queue
+v1/test_queue
+bin/
+*.wal
+*.lock
+*.db
+*.db-*
+bench-*/
+.tools/
