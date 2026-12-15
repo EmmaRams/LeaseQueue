@@ -15,6 +15,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: go mod verify
-      - run: go test -race -count=1 ./...
-      - run: go build ./cmd/leasequeue
+      - run: make quick
+      - run: make race
       - run: cd v3 && python -m unittest -v && python simulate.py --count 30
